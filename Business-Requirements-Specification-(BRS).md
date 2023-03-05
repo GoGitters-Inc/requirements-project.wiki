@@ -173,3 +173,7 @@ All data security protocols must be met for storing repository information.
 
 SE - Software Engineering
 SEC - Software Engineering Club
+
+> ## 8.2 Concept Art
+![4C16C6DB-271C-4D47-B74F-39EC98A7A566](https://user-images.githubusercontent.com/89165878/222941618-03e82bb9-37f9-4bc1-ba2b-61004f15b433.jpeg)
+
