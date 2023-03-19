@@ -6,6 +6,9 @@
 - Club administrators: responsible for managing the system and ensuring its successful operation.
 - IT support staff: responsible for maintaining the system and providing technical support to users.
 
+![1AB5C115-F9A6-410E-96B2-2A3B0D449F24](https://user-images.githubusercontent.com/89165878/226197791-e6121194-ccf7-44f6-8aec-711219c69b2a.jpeg)
+
+
 ### User Characteristics
 
 - Educational level: users will likely have a background in software engineering or a related field.
