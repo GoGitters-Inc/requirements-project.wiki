@@ -1,5 +1,4 @@
 > # General Requirement Statement Notes
-[Enter text]
 
 >> ## Product and Process Requirements
 
